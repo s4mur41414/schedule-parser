@@ -2,68 +2,12 @@ BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:ics.py - http://git.io/lLljaA
 BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ХВАТАЛИНА ЕКАТЕРИНА ОЛЕГОВНА\nГруппа: 441-2
-DTEND:20270118T070000Z
-LOCATION:к.16 321 | ХВАТАЛИНА Е.О.
-DTSTART:20270118T053000Z
-SUMMARY:Системное программное обеспечение
-UID:ad6c7573-8e27-4799-8a56-1647d367bc6f@ad6c.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ФОМИЧЕВА ЕЛЕНА ИВАНОВНА\nГруппа: 441-2
-DTEND:20261229T122000Z
-LOCATION:к.24 102 | ФОМИЧЕВА Е.И.
-DTSTART:20261229T105000Z
-SUMMARY:Экономика и управление
-UID:39eb42a2-9c8a-4f70-969c-7584cbb9e756@39eb.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
-DTEND:20261230T140000Z
-LOCATION:к.16 102 | ТАЛАНОВ В.М.
-DTSTART:20261230T123000Z
-SUMMARY:Администрирование систем управления базами данных
-UID:45343c37-356a-4cdf-9831-98139cc899f6@4534.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ЕГУНОВА АЛЛА ИВАНОВНА\nГруппа: 441-2
-DTEND:20270113T103500Z
-LOCATION:к.16 401 | ЕГУНОВА А.И.
-DTSTART:20270113T090500Z
-SUMMARY:Сети и телекоммуникации
-UID:2f8987d1-2c9a-4c0e-b558-0f6bc88cd3ee@2f89.org
-END:VEVENT
-BEGIN:VEVENT
 DESCRIPTION:Преподаватель: ЕГУНОВА АЛЛА ИВАНОВНА\nГруппа: 441-2
 DTEND:20270122T070000Z
 LOCATION:к.16 401 | ЕГУНОВА А.И.
 DTSTART:20270122T053000Z
 SUMMARY:Сети и телекоммуникации
-UID:fd199386-3c36-4748-b820-b2c507756e29@fd19.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ЕГУНОВА АЛЛА ИВАНОВНА\nГруппа: 441-2
-DTEND:20261230T103500Z
-LOCATION:к.16 401 | ЕГУНОВА А.И.
-DTSTART:20261230T090500Z
-SUMMARY:Сети и телекоммуникации
-UID:8cd06ddb-440d-4c82-bebf-9cb0ac60d4a0@8cd0.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
-DTEND:20270113T140000Z
-LOCATION:к.16 102 | ТАЛАНОВ В.М.
-DTSTART:20270113T123000Z
-SUMMARY:Администрирование систем управления базами данных
-UID:7daa9c84-9c64-4580-a3db-ee7d97602348@7daa.org
-END:VEVENT
-BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ФЕДОСИН СЕРГЕЙ АЛЕКСЕЕВИЧ\nГруппа: 441-2
-DTEND:20270112T140000Z
-LOCATION:к.16 104 | ФЕДОСИН С.А.
-DTSTART:20270112T123000Z
-SUMMARY:Программная инженерия
-UID:3ecbcb9d-146b-4f1a-a41d-0e9b6d42d908@3ecb.org
+UID:b3f3a1a6-103c-43a0-8d49-88c4efffadcd@b3f3.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Преподаватель: УСМАНОВ БУЛАТ ВИТАЛЬЕВИЧ\nГруппа: 441-2
@@ -71,15 +15,23 @@ DTEND:20261229T103500Z
 LOCATION:к.16 301а | УСМАНОВ Б.В.
 DTSTART:20261229T090500Z
 SUMMARY:Надежность\, эргономика и качество информационно-вычислительных систем
-UID:cc841eba-468e-4c42-8f6c-67566ee0af17@cc84.org
+UID:b2692e74-2ea3-4dc2-97dd-f60eba457d3e@b269.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ФОМИЧЕВА ЕЛЕНА ИВАНОВНА\nГруппа: 441-2
-DTEND:20261230T122000Z
-LOCATION:к.24 203 | ФОМИЧЕВА Е.И.
-DTSTART:20261230T105000Z
-SUMMARY:Экономика и управление
-UID:b8dbd302-4d96-4fbe-ac1d-000b6744f53a@b8db.org
+DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
+DTEND:20261230T140000Z
+LOCATION:к.16 102 | ТАЛАНОВ В.М.
+DTSTART:20261230T123000Z
+SUMMARY:Администрирование систем управления базами данных
+UID:aa8341ea-1258-4abb-bd5c-e016407f4691@aa83.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
+DTEND:20270113T140000Z
+LOCATION:к.16 102 | ТАЛАНОВ В.М.
+DTSTART:20270113T123000Z
+SUMMARY:Администрирование систем управления базами данных
+UID:1d282c08-9acc-41c3-ac5f-060f166d645a@1d28.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
@@ -87,23 +39,31 @@ DTEND:20261230T154000Z
 LOCATION:к.16 502 | ТАЛАНОВ В.М.
 DTSTART:20261230T141000Z
 SUMMARY:Администрирование систем управления базами данных
-UID:dc95e56a-4784-4c71-a4d5-febde12ccd8c@dc95.org
+UID:adfb58e9-5b51-4bb4-8fe9-e6ee65ffcedf@adfb.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
-DTEND:20270113T154000Z
-LOCATION:к.16 502 | ТАЛАНОВ В.М.
-DTSTART:20270113T141000Z
-SUMMARY:Администрирование систем управления базами данных
-UID:2b3102e4-9613-49b2-9d61-81208570f1d8@2b31.org
+DESCRIPTION:Преподаватель: ХВАТАЛИНА ЕКАТЕРИНА ОЛЕГОВНА\nГруппа: 441-2
+DTEND:20270118T070000Z
+LOCATION:к.16 321 | ХВАТАЛИНА Е.О.
+DTSTART:20270118T053000Z
+SUMMARY:Системное программное обеспечение
+UID:f0509af7-b1a6-4707-b3b5-21bc984188fb@f050.org
 END:VEVENT
 BEGIN:VEVENT
-DESCRIPTION:Преподаватель: УСМАНОВ БУЛАТ ВИТАЛЬЕВИЧ\nГруппа: 441-2
-DTEND:20270112T103500Z
-LOCATION:к.16 301а | УСМАНОВ Б.В.
-DTSTART:20270112T090500Z
-SUMMARY:Надежность\, эргономика и качество информационно-вычислительных систем
-UID:6ab7d77b-fffd-42a9-9e87-96033b1ad4d4@6ab7.org
+DESCRIPTION:Преподаватель: ФОМИЧЕВА ЕЛЕНА ИВАНОВНА\nГруппа: 441-2
+DTEND:20261229T122000Z
+LOCATION:к.24 102 | ФОМИЧЕВА Е.И.
+DTSTART:20261229T105000Z
+SUMMARY:Экономика и управление
+UID:26a9fb12-117c-4743-94d5-3bd2642fc41b@26a9.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: ЕГУНОВА АЛЛА ИВАНОВНА\nГруппа: 441-2
+DTEND:20261230T103500Z
+LOCATION:к.16 401 | ЕГУНОВА А.И.
+DTSTART:20261230T090500Z
+SUMMARY:Сети и телекоммуникации
+UID:618a96fd-864f-42df-99a8-6764ffe72e3c@618a.org
 END:VEVENT
 BEGIN:VEVENT
 DESCRIPTION:Преподаватель: ФОМИЧЕВА ЕЛЕНА ИВАНОВНА\nГруппа: 441-2
@@ -111,6 +71,46 @@ DTEND:20270112T122000Z
 LOCATION:к.24 102 | ФОМИЧЕВА Е.И.
 DTSTART:20270112T105000Z
 SUMMARY:Экономика и управление
-UID:0e1811e3-722d-4655-abfd-cd31320f3199@0e18.org
+UID:3aec68b6-30ae-46ef-83ce-e9b44d08333b@3aec.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: ФЕДОСИН СЕРГЕЙ АЛЕКСЕЕВИЧ\nГруппа: 441-2
+DTEND:20270112T140000Z
+LOCATION:к.16 104 | ФЕДОСИН С.А.
+DTSTART:20270112T123000Z
+SUMMARY:Программная инженерия
+UID:1716c9ec-c81c-4eac-8569-bab69dd64153@1716.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: УСМАНОВ БУЛАТ ВИТАЛЬЕВИЧ\nГруппа: 441-2
+DTEND:20270112T103500Z
+LOCATION:к.16 301а | УСМАНОВ Б.В.
+DTSTART:20270112T090500Z
+SUMMARY:Надежность\, эргономика и качество информационно-вычислительных систем
+UID:55d8314e-42a6-4ccc-b555-a7bcc825361a@55d8.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: ТАЛАНОВ ВИКТОР МИХАЙЛОВИЧ\nГруппа: 441-2
+DTEND:20270113T154000Z
+LOCATION:к.16 502 | ТАЛАНОВ В.М.
+DTSTART:20270113T141000Z
+SUMMARY:Администрирование систем управления базами данных
+UID:67d1904c-35dc-446e-be40-71cf3f5a8e7b@67d1.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: ФОМИЧЕВА ЕЛЕНА ИВАНОВНА\nГруппа: 441-2
+DTEND:20261230T122000Z
+LOCATION:к.24 203 | ФОМИЧЕВА Е.И.
+DTSTART:20261230T105000Z
+SUMMARY:Экономика и управление
+UID:60c3d81f-3489-4c8e-862f-c6646b0fb826@60c3.org
+END:VEVENT
+BEGIN:VEVENT
+DESCRIPTION:Преподаватель: ЕГУНОВА АЛЛА ИВАНОВНА\nГруппа: 441-2
+DTEND:20270113T103500Z
+LOCATION:к.16 401 | ЕГУНОВА А.И.
+DTSTART:20270113T090500Z
+SUMMARY:Сети и телекоммуникации
+UID:b0100b64-a84f-4003-98a8-706ed7f77e4f@b010.org
 END:VEVENT
 END:VCALENDAR
